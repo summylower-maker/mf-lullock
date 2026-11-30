@@ -27,6 +27,11 @@ the file system. Sound starts after your first click or touch; the ♪ button
 mutes it, ↺ starts over. Keyboard works too: click a ring to pick it, then
 use ← and → to turn it slowly.
 
+The four fixed moments in `screenshots/` come from the app itself, via
+`?shot=start`, `?shot=dimmed`, `?shot=breath` and `?shot=goodnight` — each
+opens the puzzle in that exact state, so a screenshot always catches the
+same picture (see `shots.json`).
+
 ## Files
 
 - `game/index.html` — the page: canvas, title, hint, buttons
