@@ -1,5 +1,9 @@
 # Lullock — a bedtime puzzle that dims you to sleep
 
+[![make.fun · u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+[![rank](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/summylower-maker/mf-lullock/rank.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+[![reward](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/summylower-maker/mf-lullock/reward.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+
 A slow puzzle for the end of the day. Three rings turn under a night sky,
 each carrying a slice of the moon and a few stars. Drag a ring — mouse or
 touch — until its gold dot reaches the top and the ring settles with a soft
@@ -45,5 +49,5 @@ same picture (see `shots.json`).
 - `main.ts` — the make.fun entrypoint: copies `game/` and `screenshots/`
   to the output directory and writes `dossier.json`
 
-MIT licensed. Built for the make.fun bounty "Lullock: the bedtime puzzle
-that dims you to sleep".
+MIT licensed. Built for the [make.fun bounty "Lullock: the bedtime puzzle
+that dims you to sleep"](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95).
